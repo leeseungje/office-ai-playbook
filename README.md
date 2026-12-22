@@ -12,11 +12,11 @@
 
 ## 사용법
 
-1. 업무 폴더에 `templates/AGENTS.md`(Codex) 또는 `templates/CLAUDE.md`(Claude Code)를 복사한다.
-2. `templates/실수노트.md`를 함께 복사한다.
-3. `prompts/작업지시.md` 양식으로 작업을 지시한다.
-4. 결과를 받으면 `checklists/검수표.md`로 확인한다.
-5. 실수가 나오면 실수노트에 한 줄 추가한다.
+1. 이 레포를 내려받는다. GitHub 페이지의 `Code` 버튼에서 `Download ZIP`을 누르거나, `git clone`으로 받는다.
+2. 본인 업무 폴더에 `templates/AGENTS.md`(Codex) 또는 `templates/CLAUDE.md`(Claude Code) 중 쓰는 도구에 맞는 파일과 `templates/실수노트.md`를 복사해 넣는다.
+3. 그 폴더에서 AI를 실행하면 규칙을 읽고 시작한다. 작업은 `prompts/작업지시.md` 양식으로 지시하고, 결과를 받으면 `checklists/검수표.md`로 확인한다.
+4. 실수가 나오면 `실수노트.md`에 한 줄 추가한다.
+5. GitHub 주소만 AI에게 던지는 것으로는 다음 세션에 규칙이 남지 않으므로, 로컬 폴더에 넣는 단계가 필요하다.
 
 ## 폴더 구조
 
