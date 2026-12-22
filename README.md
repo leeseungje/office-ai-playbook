@@ -13,10 +13,10 @@
 ## 사용법
 
 1. 이 레포를 내려받는다. Code 버튼의 Download ZIP 또는 git clone을 쓴다.
-2. 본인 업무 폴더에 templates 안의 AGENTS.md, CLAUDE.md, 실수노트.md, 용어집.md와 rules 폴더를 복사한다. CLAUDE.md는 AGENTS.md를 불러오므로 두 파일을 함께 복사한다.
+2. 본인 업무 폴더에 templates 안의 AGENTS.md, CLAUDE.md, 실수노트.md, 용어집.md와 rules 폴더, checklists의 검수표.md, prompts의 작업지시.md를 복사한다. CLAUDE.md는 AGENTS.md를 불러오므로 두 파일을 함께 복사한다.
 3. 업무 폴더 안에 00_원본, 01_작업, 02_결과 폴더를 만든다.
-4. 그 폴더에서 AI를 실행하고 prompts/작업지시.md 양식으로 작업을 지시한다.
-5. 결과를 받으면 checklists/검수표.md로 확인한다.
+4. 그 폴더에서 AI를 실행하고 작업지시.md 양식으로 작업을 지시한다.
+5. 결과를 받으면 검수표.md로 확인한다.
 6. 실수가 나오면 실수노트.md에 한 줄 추가한다. 같은 실수가 두 번 이상 나오면 AGENTS.md 규칙으로 옮기고 노트에서는 지운다.
 
 GitHub 주소만 AI에게 던지는 것으로는 다음 세션에 규칙이 남지 않습니다. 로컬 업무 폴더에 파일을 넣는 단계가 필요합니다.
@@ -25,7 +25,8 @@ AI에게 세팅을 맡길 때는 업무 폴더에서 아래 문장을 그대로 
 
 ```
 이 레포를 보고 내 업무 폴더에 세팅해줘.
-templates의 AGENTS.md, CLAUDE.md, 실수노트.md, 용어집.md와 rules 폴더를 이 폴더에 복사하고,
+templates의 AGENTS.md, CLAUDE.md, 실수노트.md, 용어집.md와 rules 폴더,
+checklists의 검수표.md와 prompts의 작업지시.md도 이 폴더에 복사하고,
 00_원본, 01_작업, 02_결과 폴더를 만들어줘.
 앞으로 작업할 때 그 규칙을 따르고 실수가 나오면 실수노트에 기록해줘.
 https://github.com/leeseungje/office-ai-playbook
